@@ -9,7 +9,7 @@ The certification recognizes the successful completion of the required coursewor
 
 The certificate can be viewed below or by opening the certificate image in this folder.
 
-![Scientific Computing with Python Certificate](certificate_python1.png)
+![Scientific Computing with Python Certificate](certificate/certificate_python1.png)
 
 ---
 
